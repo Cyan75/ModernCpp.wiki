@@ -15,7 +15,6 @@ Welcome to the ModernCpp wiki!
   3. Linking : link with the standard libraries
   4. Generate .exe : the output of linking
 
-
 * Primitive types
    * Arithmatic(bytes)
 >  see `<climits>` or `<limits.h>` and `<cfloat>` or `<float.h>`
@@ -35,3 +34,12 @@ Welcome to the ModernCpp wiki!
    * `<iostream>`
      * cout <<
      * cin >>
+
+* Function Call
+   * C++ compilers does not allow invoking the function before it sees the prototype or the definition
+   * functions in different files
+      * All other files must have the prototype or the declaration before invoking
+      * make a new .cpp file having the definition of the function in the source file directory
+      * make a header file to write the prototyping or declaration of the function in the header file directory
+      * the source file with main() only includes the header file. Not the cpp file
+      * functions defined before main() must be inside of the main source file
