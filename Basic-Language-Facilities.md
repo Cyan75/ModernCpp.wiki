@@ -40,3 +40,34 @@
       * make a header file to write the prototyping or declaration of the function in the header file directory
       * the source file with main() only includes the header file. Not the cpp file
       * functions defined before main() must be inside of the main source file
+
+
+* Uniform Initialisation
+   * use `{}` to initialise all types, both scalar and array
+   * direct and copy initialisation
+      * direct : `int a(5);`
+      * copy : `int a = 5;`
+         * aggregate initialisation : `int a[3] = {1, 2, 3};`
+   * value initialisation(unifor initialisation)
+        * `int b{5}`
+        * `char b[10] {};`
+   * value initialisation of variables based on heap
+     * `int *p1 = new int{}`
+     * `char *p2 = new char[10]{};`
+   * advantages
+     * forces initialisation
+     * can use direct initialisation for array types
+     * prevents narrowing conversions. float ⟶ int
+       * `float f{};` `int i{f};`
+
+* Pointers
+   * all the  pointers should be initialised
+   * void pointers 
+      * can point any kind of variable
+      * are used in special cases
+   * null pointers(nullptr instead of NULL)
+      * defined as 0 in most compilers
+      * used to initialise pointer types
+      * C++11 : **nullptr**
+        * `int *ptr = nullptr;`
+      * cannot write into a null pointer
