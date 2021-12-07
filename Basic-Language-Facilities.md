@@ -77,11 +77,12 @@
    | Reference | Pointer |
    | - | - |
    | needs an initialiser | initialiser is optional |
-   | should be l-value | need not be l-value |
+   | should be †l-value | need not be l-value |
    | cannot be nullptr | can be nullptr |
    | bound to its reference | can point to other variables |
    | no storage needed. it is another name | has its own storage with a different address |
-   | dereference not required | require dereference operator to access the value |
+   | dereference not required | require dereference operator to access the value |  
+
     † l-value : a locator or left value can be modified
 
 * const : a good practice for magic numbers
