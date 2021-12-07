@@ -71,3 +71,14 @@
       * C++11 : **nullptr**
         * `int *ptr = nullptr;`
       * cannot write into a null pointer
+
+
+* Reference vs Pointer
+   | Reference | Pointer |
+   | - | - |
+   | needs an initialiser | initialiser is optional |
+   | should be l-value | need not be l-value |
+   | cannot be nullptr | can be nullptr |
+   | bound to its reference | can point to other variables |
+   | no storage needed. it is another name | has its own storage with a different address |
+   | dereference not required | require dereference operator to access the value |
