@@ -82,3 +82,18 @@
    | bound to its reference | can point to other variables |
    | no storage needed. it is another name | has its own storage with a different address |
    | dereference not required | require dereference operator to access the value |
+    † l-value : a locator or left value can be modified
+
+* const : a good practice for magic numbers
+   * values cannot be modified
+   * commonly used with references
+   * with a compound type
+      * a pointer to a constant must be a constant. 
+       ```c++
+         const int MAX_SIZE = 10;
+         const int *const ptr = & MAX_SIZE;
+       ```
+     * a reference to a constant : frequent for arguments
+       * initial value of reference to non-const must be an l-value
+       * Either a literal or an l-value can be passed to a constant reference 
+  
