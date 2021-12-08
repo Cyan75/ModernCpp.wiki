@@ -1,16 +1,16 @@
 * VS project structure
   * a project has multiple solutions each of which have multiple cpp files.
 
-* C++ Build Steps
-  1. Preprocessor `#`
-     * `include`s get replaced with file content
+* ### **C++ Build Steps**
+  #### 1. Preprocessor `#`
+     * `include` s get replaced with file content
      * macros are expanded
-  2. Compilation
+  #### 2. Compilation
      * syntax check
      * convert .cpp and .h to .obj, object code
         * object code contains a sequence of machine-readable instructions that is processed by the CPU
-  3. Linking : link with the standard libraries
-  4. Generate .exe : the output of linking
+  #### 3. Linking : link with the standard libraries
+  #### 4. Generate .exe : the output of linking
 
 * Primitive types
    * Arithmatic(bytes)
@@ -98,3 +98,12 @@
        * initial value of reference to non-const must be an l-value
        * Either a literal or an l-value can be passed to a constant reference 
   
+
+* auto : the compiler infers the type - strongly depends on the initialiser 
+   * avoid using asterisk when initialising references or pointers for auto
+    ```c++
+    const int x = 10;
+    const auto var = x;
+    auto &var1 = x;
+    auto ptr = &x;
+    ```
