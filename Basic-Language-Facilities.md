@@ -107,3 +107,20 @@
     auto &var1 = x;
     auto ptr = &x;
     ```
+
+* range-based for loop
+   ```c++
+    int arr[] = {1,2,3,4,5};
+    for(auto &x : arr) {
+       std::cout<<x<<" ";
+    }
+   int * pBegin = std::begin(arr);
+   int * pEnd = std::end(arr);
+   while (pBegin != pEnd){
+     std::cout<< *pBegin <<" ";
+     ++pBegin;
+   }
+   ```
+   * `std::begin(arr)` and `std::end(arr)`
+      * `std::begin(arr)` : address of the beginning of arr
+      * `std::end(arr)` : address of the end of arr
