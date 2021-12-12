@@ -158,13 +158,24 @@
 
 * Inline Functions `inline`
      * such functions defined in a header file
-     * requests the compiler to replace the call with the function body
+     * **requests the compiler** (not a command - the compiler may ignore it) to replace the call with the function body
         * cause the compiler to replace the function call with the body of the function without the overhead of the function call  
         * the semantics of the function is first evaluated and then the result is passed as an argument
-*s ˆedisassembly window with a break point
+     * the overhead of the function call is avoided
+         * stack memory for argument not required
+         * no need to save the return address
+     * see disassembly window with a break point
         > * as all the optimisation is turned off in debugging mode,  `inline` is disabled
         > * project - properties - optimisation - inline function : any suitable
         * find the function call
-
+     * certain functions may not be inlined
+        * large functions
+        * functions having too many conditional statements
+        * recursive functions
+        * functions invoked through pointers
+        * etc
+     * different from compiler to compiler
+        * modern compilers may automatically inline even non-inline functions
+     * excessive use may enlarge the size of the binary 
 
 
