@@ -155,3 +155,16 @@
    }
    ```
    * passing the default values from the left
+
+* Inline Functions `inline`
+     * such functions defined in a header file
+     * requests the compiler to replace the call with the function body
+        * cause the compiler to replace the function call with the body of the function without the overhead of the function call  
+        * the semantics of the function is first evaluated and then the result is passed as an argument
+*s ˆedisassembly window with a break point
+        > * as all the optimisation is turned off in debugging mode,  `inline` is disabled
+        > * project - properties - optimisation - inline function : any suitable
+        * find the function call
+
+
+
