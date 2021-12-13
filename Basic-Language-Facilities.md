@@ -180,12 +180,45 @@
 
 * Function Pointers
     * pointer that holds the address of the function
-    * the type is same as the signature of the function
+    * the type is the same as the signature of the function
     * can be used to indirectly invoke the function even if the function name is not known
     * used by algorithms and classes for customisation
     * semantics
        * always declared within the round brackets
           * flanked by the signature of the function
-       * `<ret>`(*funtionPointer)(arg) = &Function` form
+       * `<ret>(*funtionPointer)(arg) = &Function` form
           * `int(*PtrAdd)(int,int) = &Add`
-    * `atexit()` : registers the pointer to the function internally in the C library and is invoked after main()
+    * `atexit()`: registers the pointer to the function internally in the C library and is invoked after main()
+
+* Namespace
+   * named declarative region used for declaring types
+   * types are not visible outside the namespace
+       * introduces a scope
+   * Standard library : std
+   * prevents name clashes
+   * helps modularise code
+   * opening the entire namespace is not desired
+       * `using namespace std;`
+   * instead, use the using declarative and open a specific type
+       * `using std::cout ;`
+   * can nest a namespace with a different level of subnamespace
+    ```C++
+     namespace Sort{
+        void Quick(){}
+        void Insert(){}
+        void Merge(){}
+        namespace Comparison{
+            void Less(){}
+            void Greater(){}
+        }
+     }
+
+     Sort::Comparison::Less();
+    ```
+    * a namespace without a name : the internal functions are only available within the source file
+    ```C++
+    namespace {
+        InternalFunction(){}
+    }
+    ```
+      
