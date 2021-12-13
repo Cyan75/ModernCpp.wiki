@@ -178,4 +178,14 @@
         * modern compilers may automatically inline even non-inline functions
      * excessive use may enlarge the size of the binary 
 
-
+* Function Pointers
+    * pointer that holds the address of the function
+    * the type is same as the signature of the function
+    * can be used to indirectly invoke the function even if the function name is not known
+    * used by algorithms and classes for customisation
+    * semantics
+       * always declared within the round brackets
+          * flanked by the signature of the function
+       * `<ret>`(*funtionPointer)(arg) = &Function` form
+          * `int(*PtrAdd)(int,int) = &Add`
+    * `atexit()` : registers the pointer to the function internally in the C library and is invoked after main()
