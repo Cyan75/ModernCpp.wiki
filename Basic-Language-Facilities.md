@@ -157,6 +157,7 @@
    * passing the default values from the left
 
 * Inline Functions `inline`
+> stop using macros!
      * such functions defined in a header file
      * **requests the compiler** (not a command - the compiler may ignore it) to replace the call with the function body
         * cause the compiler to replace the function call with the body of the function without the overhead of the function call  
