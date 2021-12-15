@@ -11,3 +11,12 @@
        * the pointer becomes a dangling pointer
        * a dangling pointer should be handled by assigning NULL to it
        * the programmer should check the return type, the value of the pointer after using `malloc`, `calloc`, or `realloc`
+
+
+  ### 2. `new` and `delete` : these are operators, not functions
+      * allocate the memory and initialise
+      * new with classes can also call the constructor
+      * the pointer after `delete` is a dangling pointer so it has to be set as a null pointer 
+
+  ### 3. `new[]` and `delete[]` : for dynamic arrays
+      * 
