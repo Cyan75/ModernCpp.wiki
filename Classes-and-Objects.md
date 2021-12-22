@@ -52,7 +52,7 @@
     * have to be defined outside the class for initialisation
     * default initialisation assigns default value of the type
 * Static Member Functions
-    * Functions qualified with static keyword
+    * Functions qualified with `static` keyword
     * required only in declaration
     * belong to class and not objects
     * do not receive this pointer
@@ -60,3 +60,26 @@
     * can be invoked directly through the class name
        * disassembly view : no address of an object is being passed
 
+* Copy Constructor  
+   * the copy of an object is created when...  
+       1. manually create a copy of the object
+       2. an object is passed by value into a function
+       3. the function returns the object by value
+   * shallow copy : copying the address(pointer) of the object
+       ```
+       int *p1 = new int(1);
+       int *p2 = p1;
+       ```
+   * deep copy : copying the value of the object
+       ```
+       int *p3 = new int(*p1);
+       ```
+   * all should be defined if a user implements any of them
+    > * the constructor may have some resource
+    > * non-implementing user defined operations can lead to memory leak or shallow copy
+      * Destructor : frees the resource
+      * Copy constructor : performs a deep copy
+      * Copy assignment operator : performs a deep copy
+
+
+     
