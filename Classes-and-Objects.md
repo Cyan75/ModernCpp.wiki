@@ -82,4 +82,34 @@
       * Copy assignment operator : performs a deep copy
 
 
+* Delegating Constructor
+   * allow a constructor to invoke another constructor
+   * replacement for common initialisation
+   * reduces duplicate initialisation doe in multiple constructors
+   ```C++
+   class Class{
+        Class():Class(val1, val2){
+        Class(arg1, arg2){
+        // initialisation 
+   ```
+
+* Default & Deleted Functions
+   * a way of requesting the compiler to generate a default implementation of 
+some functions
+   * `default` : for only functions that can be synthesized by the compiler
+       * destructor, copy constructor, assignment operator
+   ```C++
+   class Inteter{
+      int m_value{0};
+   public:
+      //Integer(){
+      //   m_value = 0; 
+      //}
+      Integer() = default;
+      Integer(int value){
+           m_value = value;
+      }
+   };
+   ```
+   * `delete` : tells a compiler not to synthesize the copy constructor
      
