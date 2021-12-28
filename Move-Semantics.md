@@ -79,4 +79,13 @@ int Add(int x, int y){
       const int &r6 =3;    //allowed 
       ```
 ## 2. Move Semantics
-     * 
+  * Move vs Copy
+     * Copy is implemented through copy constructor
+     * Copy of the object state is created
+         * any cloned member pointer will point to the same address
+            * dangling pointer warning!
+     * wasteful in case copy is created from a temporary
+     * instead, the state can be moved from the source object
+         * by deleting only the pointer of the source object
+     * implemented through move semantics
+         * faster than deep copying with copy constructor
