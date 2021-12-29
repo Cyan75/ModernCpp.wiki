@@ -89,3 +89,24 @@ int Add(int x, int y){
          * by deleting only the pointer of the source object
      * implemented through move semantics
          * faster than deep copying with copy constructor
+
+## 3. Rule of 5 & 0
+> any resource owned by a class must be released
+     * Rule of 5
+        * if a class has ownership semantics, then it must provide a user-defined...
+           * Destructor
+           * Copy constructor
+           * Copy assignment operator
+           * Move constructor
+           * Move assignment operator 
+        * this ensures proper handling of the underlying resource
+     * Rule of 0
+        * if the class does not have ownership semantics, do not provide any user-defined function of Rule of 5
+        * the compiler will automatically synthesize the necessary functions
+        * any user-defined implementation of some functions will prevent the compiler from synthesizing others
+             * a customised move operation will delete the copy and the other move operations
+        * a default specifier will cause the compiler to synthesize a default implementation of the move assignment         
+ 
+  
+       
+     
