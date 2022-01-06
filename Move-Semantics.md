@@ -107,6 +107,29 @@ int Add(int x, int y){
              * a customised move operation will delete the copy and the other move operations
         * a default specifier will cause the compiler to synthesize a default implementation of the move assignment         
  
+## 4. Copy Elision : the compiler eliminates temporary objects
+   > * v.elide : to omit or leave out
+   > * n.elision : the act of omission
+   * the compiler will omit temporal obj creation
+   * compilation with `g++ -fno-elide-constructors main.cpp` will disable the elision
+  ```C++
+  Integer Add(int a, int b){
+    Integer temp(a+b);   // obj creation : CTOR
+    return temp;         // obj creation : CTOR
+  }
+  int main(int argc, const char * argv[]) {
+    Integer a = 3;          // invokes a parametrised CTOR : elision
+    Integer b = Add(3,5);   //obj creation : CTOR
+    // elision :  only one CTOR
+    // w/o elision : three CTOR
+    
+    return 0;
+  }
+  ```
+     * Named return value optimisation : `temp` obj returned by value is elided
+     * `temp` that will be moved to `b` will also be elided 
+     * return value optimisation : the returned obj w/o a named value will also be elided
+  
   
        
      
