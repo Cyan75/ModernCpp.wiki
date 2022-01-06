@@ -125,10 +125,10 @@ int Add(int x, int y){
     
     return 0;
   }
-  ```
-     * Named return value optimisation : `temp` obj returned by value is elided
-     * `temp` that will be moved to `b` will also be elided 
-     * return value optimisation : the returned obj w/o a named value will also be elided
+  ``` 
+   * Named return value optimisation : `temp` obj returned by value is elided
+   * `temp` that will be moved to `b` will also be elided 
+   * return value optimisation : the returned obj w/o a named value will also be elided
   
   
        
