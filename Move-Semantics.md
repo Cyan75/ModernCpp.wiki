@@ -92,8 +92,8 @@ int Add(int x, int y){
 
 ## 3. Rule of 5 & 0
 > any resource owned by a class must be released
-     * Rule of 5
-        * if a class has ownership semantics, then it must provide a user-defined...
+   * Rule of 5
+       * if a class has ownership semantics, then it must provide a user-defined...
            * Destructor
            * Copy constructor
            * Copy assignment operator
