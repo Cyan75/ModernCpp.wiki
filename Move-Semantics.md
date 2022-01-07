@@ -130,6 +130,13 @@ int Add(int x, int y){
    * `temp` that will be moved to `b` will also be elided 
    * return value optimisation : the returned obj w/o a named value will also be elided
   
-  
-       
+## 5.`std::move`
+   * forces the compiler to use move functions instead of the copy
+   * always used with L-values
+   * when moving the state of an obj to another after some operation, the initial obj will release the underlying resources
+   * commonly used with unique pointer 
+   * objects that are not copyable or does not provide copy operations
+      * a copy of a file stream cannot be created
+   * using `std::move` to the primitive types is redundant: it does not do anything
+    
      
