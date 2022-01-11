@@ -4,3 +4,4 @@ Welcome to the ModernCpp wiki!
 * [Memory Management Part 1](https://github.com/Cyan75/ModernCpp/wiki/Memory-Management-Part-1)
 * [Classes and Objects](https://github.com/Cyan75/ModernCpp/wiki/Classes-and-Objects)
 * [Move Semantics](https://github.com/Cyan75/ModernCpp/wiki/Move-Semantics)
+* [Operator Overloading](https://github.com/Cyan75/ModernCpp/wiki/Operator-Overloading)
