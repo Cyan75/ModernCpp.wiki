@@ -4,3 +4,7 @@
    * the number of required arguments
       * global function : the same number of arguments as the operands
       * member function : only one operand is passed as argument through this pointer
+   * `friend` : makes a function or a class a friend to the class
+      * friends can access all the members of the class(private, protected, or public)
+
+## 2. Basic Smart Ponters 
