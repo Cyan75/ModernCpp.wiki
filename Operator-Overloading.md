@@ -12,3 +12,30 @@
    * the lifetime of a resource is bound to a local object
        * when the local object is destroyed, its destructor will automatically release the resource
    * smart pointer behaves like a pointer but automatically frees the memory 
+
+## 3. Smart Pointers
+   1. `std::unique_ptr`
+      * does not share the underlying resource
+      * cannot create a copy of the unique pointer
+      * the unique pointer can be moved
+      * cannot used after move
+   2. `std::shared_ptr`
+      * share the underlying resource with other parts of the code
+      * internally implements a reference count
+      * whenever a copy of the shared pointer is created, the reference count is incremented by one
+      * the reference count is decremented when a copy of the shared pointer is destroyed
+      * if the reference count becomes 0, the underlying resource is released 
+
+## 4. Rules
+   * The basic behaviour(evaluation order, precedence, the number of operands) does not change
+   * Operator functions should be non-static
+       * except for `new` and `delete`
+   * operator which excepts more than one argument should always have one of the operands as a user-defined type
+   * global overload if first operand is primitive type
+   * some operators cannot be overloaded
+      * `.`, `? :`, `.*`, `sizeof`, `#`
+   * cannot define new operators
+   * overload for conventional behaviours only
+
+
+## 5. Type Conversions
