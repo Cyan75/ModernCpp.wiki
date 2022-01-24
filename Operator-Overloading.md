@@ -39,3 +39,18 @@
 
 
 ## 5. Type Conversions
+   * ordered by compiler(implicit) or user(explicit- casting operators)
+   * conversion between 
+      * basic to basic
+      * basic to user-defined
+      * user-defined to basic
+      * user-defined to user-defined
+   * Initialiser and Type conversion
+      * initialisation by using assignment operator: the compiler will implicitly invoke the corresponding parametrised constructor
+   * `explicit` Constructors cannot be invoked by any implicit type conversion
+      *  the single argument CTOR may be marked with `explicit` to avoid unwanted implicit type conversion
+   * Type conversion operator
+      * `operator<type>()` : no arguments, no return type
+      * `explicit operator <type>()` : the compiler can never use implicit conversion
+           * use explicit type conversion : `static_cast<type>`
+   
