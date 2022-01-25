@@ -9,7 +9,7 @@
 
 ## 2. Basic Smart Pointers 
    * forgetting delete leads to memory leak
-   * the lifetime of a resource is bound to a local object
+   * the lifetime of a resource is bound to a local object(Resource Acquisition Is Initialisation)
        * when the local object is destroyed, its destructor will automatically release the resource
    * smart pointer behaves like a pointer but automatically frees the memory 
 
