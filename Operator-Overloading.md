@@ -14,6 +14,7 @@
    * smart pointer behaves like a pointer but automatically frees the memory 
 
 ## 3. Smart Pointers
+> smart pointers provides the overloads of `->` and `*`
    1. `std::unique_ptr`
       * does not share the underlying resource
       * cannot create a copy of the unique pointer
@@ -53,4 +54,7 @@
       * `operator<type>()` : no arguments, no return type
       * `explicit operator <type>()` : the compiler can never use implicit conversion
            * use explicit type conversion : `static_cast<type>`
-   
+
+## 6. Initialisation, Assignment, and Member Initialiser List
+   * prefer initialisation : assignment requires more function calls than initialisation
+   * use member initialiser list instead of assigning
