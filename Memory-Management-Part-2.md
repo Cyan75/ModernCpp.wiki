@@ -29,4 +29,15 @@
         * decrement the reference count (delete underlying pointer if the reference count becomes zero
         * take ownership of this new pointer
            * the reference count of the new smart pointer is 1
-    
+
+## 3. Weak Pointers. 
+   * control block : contains information about the allocated memory. e.g. reference count
+   * a weak pointer is always initialised with a shared pointer
+   * a weak pointer will internally point to the control block
+   * after the shared pointer is released, the weak pointer will still point to the control block
+   * multiple weak pointers can point to the same shared pointer
+       * the control block will entirely maintain another reference count for the weak pointers
+       * the control block will be destroyed only when the weak pointer count will become 0
+   * `lock()` : increment the reference count by 1 and return a shared pointer
+   * `expired()` : return true when the reference count is 0, false when the reference count is not 0(when the shared pointer still exists)
+
