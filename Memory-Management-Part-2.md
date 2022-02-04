@@ -30,7 +30,7 @@
         * take ownership of this new pointer
            * the reference count of the new smart pointer is 1
 
-## 3. Weak Pointers. 
+## 3. Weak Pointers 
    * control block : contains information about the allocated memory. e.g. reference count
    * a weak pointer is always initialised with a shared pointer
    * a weak pointer will internally point to the control block
@@ -41,3 +41,26 @@
    * `lock()` : increment the reference count by 1 and return a shared pointer
    * `expired()` : return true when the reference count is 0, false when the reference count is not 0(when the shared pointer still exists)
 
+## 4. Circular References
+   * there are two objects and they point to each other
+   * using `std::shared_pointer` with circular reference, the underlying memory is not released
+      * this causes memory leak
+   * use weak pointer :  two objects each with a member pointer, two shared pointers pointing each pointing an object
+      1. first shared pointer obj is assigned to the member pointer of the second obj
+          1. ref count of the first shared pointer = 2
+          2. ref count of the second shared pointer = 1 still
+      2. the two objects are destroyed
+          1. ref count of the first shared pointer = 1 
+          2. ref count of the second shared pointer = 0 : it is destroyed also
+          3. as the second obj is destroyed, the ref count of the first becomes 0
+
+## 5. Deleter
+   * a callback releases the resource
+   * both `std::unique_ptr` and `std::shared_ptr` use default deleters
+   * use function objects as deleters rather than function pointer
+   * customised deleted
+       * function object
+       * pointer function
+   * customised deleter 
+       * unique pointer : need to specify type as a template argument(second argument)
+       * shared pointer : doesn't needed. simply pass the deleter as an argument inside the constructor
