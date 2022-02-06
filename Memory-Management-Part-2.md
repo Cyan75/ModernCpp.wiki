@@ -64,3 +64,24 @@
    * customised deleter 
        * unique pointer : need to specify type as a template argument(second argument)
        * shared pointer : doesn't needed. simply pass the deleter as an argument inside the constructor
+
+* ## Dynamic Arrays
+   * member accessing operator[] can be used for a unique pointer pointing to a dynamic array
+   ```C++
+   std::unique_ptr<int[]> p2{new int[5]{1,2,3,4,5}};
+   p2[0] = 10;
+   ```
+   * (C++17) member accessing operator[] can be used for a shared pointer pointing to a dynamic array
+   ```C++
+   std::shared_ptr<int[]> p3{new int[5]{1,2,3,4,5}};
+   p3[0] = 10;
+   ```
+
+* ## Function Making : `make_unique()` and `make_shared()`
+>  * modern C++ : avoid manually memory allocation using `new` and `delete`
+  * pass the argument that will be passed to the constructor of the type
+  * `make_unique()` does not store any other information except the pointer
+  * `make_shared()` has knowledge of the internals of the shared pointer
+     * it will allocate the memory for the code block and underlying resource using single new call
+  * make_shared for array is a feature of C++20 and later
+  * disadvantage : no custom deleter 
