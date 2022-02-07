@@ -14,3 +14,5 @@
    * it is possible to specify a type
        `enum class TrafficLight : char{RED = 'b', GREEN, YELLOW};`  
        in this case, GREEN will be 'c', and YELLOW will be 'd'
+
+* ## String
