@@ -16,3 +16,23 @@
        in this case, GREEN will be 'c', and YELLOW will be 'd'
 
 * ## String
+   * raw strings : traditional character arrays
+      * size specification
+      * in case of dynamic array, it needs to be deleted with `delete[]`
+      * `strcpy(a,b)` : store b to a
+      * `strcat(a,b)` : concatenate b to a
+      * `strcpy` and `strcat` automatically append a null terminating char at the end
+   * `std::string`
+      * do not have to care about deallocation
+      * return by value
+      * `string.c_str()` : get c- style string
+      * following three initialisation are identical but always prefer the direct initialisation
+         * `std::string s = "assign"`
+         * `std::string s("assign")`
+         * `std::string s {"direct"}` : C++11
+      * literal s 
+         ```C++
+         using namespace std::string_literals;
+         auto n2 = "Cyan Jo"s;
+         ```
+      
