@@ -13,13 +13,13 @@
   #### 4. Generate .exe : the output of linking
 
 * Primitive types
-   * Arithmatic(bytes)
+  * Arithmatic(bytes)
 >  see `<climits>` or `<limits.h>` and `<cfloat>` or `<float.h>`
-     * integral : bool(1), char(1), wchar_t(2), char16_t, char32_t, short(2), int(4), long(4), 
-        * long long(8)
-     * float : float(4), double(8), 
-        * long double(8) 
-   * void : for pointers and functions
+   * integral : bool(1), char(1), wchar_t(2), char16_t, char32_t, short(2), int(4), long(4), 
+     * long long(8)
+   * float : float(4), double(8), 
+      * long double(8) 
+ * void : for pointers and functions
 
 * Modifiers
    * modifiable : signed, unsigned, short,long
