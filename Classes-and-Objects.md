@@ -77,8 +77,8 @@
    * all should be defined if a user implements any of them
     > * the constructor may have some resource
     > * non-implementing user defined operations can lead to memory leak or shallow copy
-      * Destructor : frees the resource
-      * Copy constructor : performs a deep copy
+    * Destructor : frees the resource
+    * Copy constructor : performs a deep copy
       * Copy assignment operator : performs a deep copy
 
 
