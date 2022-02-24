@@ -24,11 +24,11 @@
      * `use_count()` : meant to be used only for debugging
      * the reference count will be decremented when an underlying pointer is deleted
        * when the reference count becomes zero, the destructor of the shared pointer will delete the pointer
-    * `reset()` : destroys the underlying object, decrements the reference count 
-      * reset with a new Pointer
-        * decrement the reference count (delete underlying pointer if the reference count becomes zero
-        * take ownership of this new pointer
-           * the reference count of the new smart pointer is 1
+   * `reset()` : destroys the underlying object, decrements the reference count 
+     * reset with a new Pointer
+       * decrement the reference count (delete underlying pointer if the reference count becomes zero
+       * take ownership of this new pointer
+          * the reference count of the new smart pointer is 1
 
 ## 3. Weak Pointers 
    * control block : contains information about the allocated memory. e.g. reference count
