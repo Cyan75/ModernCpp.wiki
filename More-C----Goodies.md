@@ -52,3 +52,18 @@
        * character : char, wchar_t, char16_t, char32_t
        * string : const char *
     * Literal operator functions cannot be member functions, always global
+* ## `constexpr`
+    * represent an expression that is constant
+    * such expressions are possibly evaluated at compile time
+    * can be applied to variable declarations of functions
+    * may increase the performance of the code as computation is done at compile time  
+
+   | `constexpr`                | `const`                               |
+   |----------------------------|---------------------------------------|
+   | evalueated at compile time | evalueated at compile time or runtime.  it can be deferred until runtime|
+   | create to expressions that can be evaluated at compile time | indicate the value cannot be modified |
+    * `constexpr` variables are `const`, but not the other way around
+    * a constexpr function accepts and returns only literal types
+       * void, scalar types(int, float, char), references, ect...
+    * should contain only single line statement that should be a return statement
+    * all constexpr functions are implicitly **inline functions**
