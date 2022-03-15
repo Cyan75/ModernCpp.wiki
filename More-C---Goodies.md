@@ -35,4 +35,20 @@
          using namespace std::string_literals;
          auto n2 = "Cyan Jo"s;
          ```
-      
+* ## User-defined Literals
+   * literal : fixed value that appears directly in the code
+   * C++11 : customisation by using different suffixes
+   * modified literals : increase type safety
+   ```
+   <return type> operator "" _ <literal> (<arguments>)
+   ```
+    * `operator ""` : defines a literal operator function
+    * `<return type>` : can be any type(can be void)
+    * `_<literal>` : always starts with underscore followed by a name
+      * literals without underscore are reserved for STL
+    * `<arguments>` : can be of following types. only these types can be suffixed to make a user-defined literal
+       * integer : unsigned long long
+       * floating point : long double
+       * character : char, wchar_t, char16_t, char32_t
+       * string : const char *
+    * Literal operator functions cannot be member functions, always global
