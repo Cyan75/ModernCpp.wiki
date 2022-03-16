@@ -67,3 +67,14 @@
        * void, scalar types(int, float, char), references, ect...
     * should contain only single line statement that should be a return statement
     * all constexpr functions are implicitly **inline functions**
+
+* ## `std::initialiser_list` (C++11)
+   * lightweight proxy object that represents an array of objects
+   * Constructed automatically from a braced list of elements
+      * auto
+      * ranged for loop
+      * constructor
+      * function
+   * not a true container but has similar behaviour
+   * provides access to its elements through iterators
+   * defined in <initialiser_list> header
