@@ -78,3 +78,6 @@
    * not a true container but has similar behaviour
    * provides access to its elements through iterators
    * defined in <initialiser_list> header
+
+* ## Dynamic Array `std::vector`
+   * do not have to worry about memory management : the vector takes care of that automatically
