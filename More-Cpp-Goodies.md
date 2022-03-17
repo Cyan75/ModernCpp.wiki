@@ -11,8 +11,8 @@
    * the scope of the enumerator is the same as that of its type
        * any redefinition of the same keyword will result in a compile error
    * [C++11] scoped enum `enum class` : differentiate with scope resolution operator `::`
-   * it is possible to specify a type
-       `enum class TrafficLight : char{RED = 'b', GREEN, YELLOW};`  
+   * it is possible to specify a type  
+   `enum class TrafficLight : char{RED = 'b', GREEN, YELLOW};`  
        in this case, GREEN will be 'c', and YELLOW will be 'd'
 
 * ## String
