@@ -81,3 +81,18 @@
 
 * ## Dynamic Array `std::vector`
    * do not have to worry about memory management : the vector takes care of that automatically
+
+* ## Unions
+   * Gives the ability to represent all the members in the same memory : save space
+   * disadvantages
+      * cannot know the active member thus its holding type
+      * nested types with non-default constructors deletes the default constructor of the union 
+      * cannot assign objects of user-defined types directly to a union member
+      * user-defined types are not destroyed simplicity
+      * cannot have a base class
+      * cannot derive from a union
+      * cannot contain virtual functions
+   * CTOR can only initialise one member
+   * members of a union is public by default
+   * the size of a union is determined by the largest member type
+   
