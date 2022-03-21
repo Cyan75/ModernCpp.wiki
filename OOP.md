@@ -23,4 +23,15 @@
       * Constructor executes from base to child
       * Destructor executes from child to base
       * Base data members will be part of child object 
+
+* ## Project : Banking Account
+   * there are accounts
+   * accounts should be managed : operations, tasks
+   * there are customers who can perform common operations : deposit, withdraw
+   * Bank can perform administrative tasks : apply interests
+
+* Constructor Inheritance
+   * base class CTOR must be invoked at child class CTOR
+   * [C++11] `using` : inherit all the base's constructor to the child
+   `using <base>::<base CTOR>`
       
