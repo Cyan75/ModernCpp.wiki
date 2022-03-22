@@ -34,4 +34,7 @@
    * base class CTOR must be invoked at child class CTOR
    * [C++11] `using` : inherit all the base's constructor to the child
    `using <base>::<base CTOR>`
+
+* Virtual and polymorphism
+   * `virtual` functions are 
       
