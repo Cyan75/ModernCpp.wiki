@@ -65,3 +65,9 @@
      * the inherited virtual pointer will be initialised (in the derived CTOR) with the address of the virtual table of the derived class
   * the address offset is 4 bytes in the virtual table for 32-bit system
   
+* `final` and `override`
+  * `final` : prevent the class from being inherited
+  * `override` : for a virtual function is being overridden
+     * it is a good practice to use `override` a base class virtual function is being overridden
+  * `override` `final` : the overridden virtual function at a derived class cannot be inherited further
+    
