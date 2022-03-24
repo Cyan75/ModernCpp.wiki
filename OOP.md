@@ -71,3 +71,17 @@
      * it is a good practice to use `override` a base class virtual function is being overridden
   * `override` `final` : the overridden virtual function at a derived class cannot be inherited further
     
+* Object Slicing : up-casting and down-casting
+  * a situation in which the compiler deliberately removes some part of an object
+  * occurs when child class object is assigned to a concrete base class object
+  * the size of a child class object may be more than its base
+  * while assigning it to a base object, some part of the memory may get overwritten
+  * this will lead to memory corruption
+  * to prevent this, the compiler slices the child object effectively removing the memory of that contains its attributes
+  * the object is then copied into the base object
+  * if a base class object is created which would invoke child class member functions, ensure that it is either a pointer or a reference
+  * up-casting 
+    * assigning a base class object to a pointer of child class object 
+    * happens automatically
+  * down-casting
+    * to cast the pointer of the base class object to the pointer of the child class object
