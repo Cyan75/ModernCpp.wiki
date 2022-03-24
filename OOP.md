@@ -85,3 +85,11 @@
     * happens automatically
   * down-casting
     * to cast the pointer of the base class object to the pointer of the child class object
+    * must check to which type will it be casted
+  * `type_id`  
+    ```C++
+    Checking ch("George", 100,10);
+    const std::type_info &ti = typeid(ch);
+    ```
+    * will work at runtime on polymorphic types and for non polymorphic types 
+
