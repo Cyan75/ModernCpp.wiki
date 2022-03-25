@@ -93,3 +93,11 @@
     ```
     * will work at runtime on polymorphic types and for non polymorphic types 
 
+* `dynamic_cast`
+   * check whether the type cast can be performed or not
+     * type castable : type casted pointer
+     * is not : null
+   * during compile time, the compiler creates the type information of the object as a type_info which is stored along with the class
+   * the dynamic cast will have to run through the hierarchy to check if the cast is available
+
+
