@@ -30,17 +30,17 @@
    * there are customers who can perform common operations : deposit, withdraw
    * Bank can perform administrative tasks : apply interests
 
-* Constructor Inheritance
+* ## Constructor Inheritance
    * base class CTOR must be invoked at child class CTOR
    * [C++11] `using` : inherit all the base's constructor to the child
    `using <base>::<base CTOR>`
 
-* Virtual and polymorphism
+* ## Virtual and polymorphism
    * derived classes overide `virtual` functions of the base
    * virtual functions are polymorphic functions
    * the code does not have to know the actual object on which the functions are invoked
 
-* Polymorphism
+* #### Polymorphism
   * different forms of the function are provided
   * the call is resolved at compile time or runtime
   * runtime polymorphism or dynamic binding
@@ -49,7 +49,7 @@
   * automatically generated through the virtual keyword
   * such functions are called polymorphic functions
 
-* Virtual Mechanism
+* #### Virtual Mechanism
   1. Get the object address
   2. Get the virtual pointer
   3. Find the position of the function in the virtual table
@@ -65,13 +65,13 @@
      * the inherited virtual pointer will be initialised (in the derived CTOR) with the address of the virtual table of the derived class
   * the address offset is 4 bytes in the virtual table for 32-bit system
   
-* `final` and `override`
+* ### `final` and `override`
   * `final` : prevent the class from being inherited
   * `override` : for a virtual function is being overridden
      * it is a good practice to use `override` a base class virtual function is being overridden
   * `override` `final` : the overridden virtual function at a derived class cannot be inherited further
     
-* Object Slicing : up-casting and down-casting
+* ## Object Slicing : up-casting and down-casting
   * a situation in which the compiler deliberately removes some part of an object
   * occurs when child class object is assigned to a concrete base class object
   * the size of a child class object may be more than its base
@@ -86,7 +86,7 @@
   * down-casting
     * to cast the pointer of the base class object to the pointer of the child class object
     * must check to which type will it be casted
-  * `type_id`  
+  * ### `type_id`  
     ```C++
     Checking ch("George", 100,10);
     const std::type_info &ti = typeid(ch);
