@@ -100,4 +100,22 @@
    * during compile time, the compiler creates the type information of the object as a type_info which is stored along with the class
    * the dynamic cast will have to run through the hierarchy to check if the cast is available
 
-
+* ## Pure Virtual Functions
+  * in such a case..
+    * does not know if the member function of the base class is not overridden by the child class
+    * child class is not forced to override the member function of the base class
+  * **pure virtual functions** `virtual` ... ` = 0;`
+    * does not have an implementation(optional)
+    * cannot be invoked(except by derived classes if defined)
+    * no entry in the V table
+    * must be overridden by the derived classes
+  * ** Abstract Class** 
+    * a class which has at least one pure virtual member function
+       * can contain other members(data, non-virtual functions, ...)
+    * it cannot be instantiated
+    * pointers and references to an abstract class can be created
+  * establishes a contract with clients
+    * any client that invoke the base member function is guaranteed that the implementation of serialize is there in the child classes
+  * **Interfaces**
+    * an abstract class only contains virtual functions
+    * used for creating modules or components that work with different kinds of applications
