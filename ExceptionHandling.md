@@ -1,0 +1,20 @@
+### Exception Handling of C++
+  * mechanism to handle errors in programs that occur at runtime
+  * these errors are called exceptions
+  * exist outside the normal functioning of the program
+  * required immediate handling by the program
+  * if not handled, the program crashes
+  * cannot be ignored unlike C error handling
+
+#### Mechanism
+  * `try`
+    * create a scope/block & exception causing code appears here
+    * can contain other try-catch statements
+  * `throw`
+    * throws an exception from the `try` block
+    * exception is object that is constructed in throw statement
+  * `catch`
+    * handler that catches the exception object
+    * should appear just after the `try` block
+    * multiple `catch` blocks can exist
+  * when the exception is thrown, the control will immediately jump to the `catch` block  
