@@ -119,3 +119,19 @@
   * **Interfaces**
     * an abstract class only contains virtual functions
     * used for creating modules or components that work with different kinds of applications
+
+* ## Multiple Inheritance
+  * inheritance from more than one class simultaneously
+  * a class can reuse or override behaviours from multiple classes
+  * diamond-shaped relationship
+  * virtual inheritance
+    * ensures that there is only one instance of the base class
+    * the CTOR of the child class will directly create an instance of the base class 
+    * for single base instance, the compiler has to invoke its CTOR from its derived most class
+       * the CTOR will get invoked only once
+    * mechanism
+      1. child1 has a virtual pointer to the instance of the base
+      2. child2 has a virtual pointer to the instance of the base
+      3. grandchild1 (inherited from both child1 and child2)
+      4. grandchild1 has instances of child1 and child2 
+      5. there are two virtual pointers that point to the same instance of the base class : point to the single instance
