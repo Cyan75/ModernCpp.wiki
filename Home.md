@@ -8,4 +8,4 @@ Welcome to the ModernCpp wiki!
 * [Memory Management Part 2](https://github.com/Cyan75/ModernCpp/wiki/Memory-Management-Part-2)
 * [More C++ Goodies](https://github.com/Cyan75/ModernCpp/wiki/More-Cpp-Goodies)
 * [OOP](https://github.com/Cyan75/ModernCpp/wiki/OOP)
-* [Exceptionn Handing](https://github.com/Cyan75/ModernCpp/wiki/ExceptionHandling)
+* [Exception Handing](https://github.com/Cyan75/ModernCpp/wiki/ExceptionHandling)
