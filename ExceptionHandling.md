@@ -18,3 +18,15 @@
     * should appear just after the `try` block
     * multiple `catch` blocks can exist
   * when the exception is thrown, the control will immediately jump to the `catch` block  
+  * multiple `catch` can be replaced by single 
+  ```c++
+  catch (std::exception&ex){
+    std::cout<<ex.what()<<std::endl;
+  }
+  ```
+  * ellipsis `...` : it can catch any kind of exception
+  ```c++
+  catch(...){
+     std::cout<<"Exception"<<std::endl;
+  }
+  ```
