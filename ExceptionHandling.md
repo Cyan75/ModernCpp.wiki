@@ -30,3 +30,10 @@
      std::cout<<"Exception"<<std::endl;
   }
   ```
+
+### Stack Unwinding
+  * the stack for the function is unwinded and any local objects that have been created on the stack will be properly destroyed by the invoked destructor
+  * only destroys local objects
+  * objects created on the heap will not be destroyed : lead to memory leak
+  * **always use smart pointers** instead of a raw pointer on heap
+  * use vector instead of dynamic arrays
