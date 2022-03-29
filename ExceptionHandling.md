@@ -16,6 +16,8 @@
   * `catch`
     * handler that catches the exception object
     * should appear just after the `try` block
+
+
     * multiple `catch` blocks can exist
   * when the exception is thrown, the control will immediately jump to the `catch` block  
   * multiple `catch` can be replaced by single 
@@ -37,3 +39,8 @@
   * objects created on the heap will not be destroyed : lead to memory leak
   * **always use smart pointers** instead of a raw pointer on heap
   * use vector instead of dynamic arrays
+
+### Constructors and Destructors
+  * if the constructor throws an exception, then the destructor does not execute
+  * use smart pointers instead of raw pointers which need to be deleted manually
+  * avoid throwing exception at the destructor
