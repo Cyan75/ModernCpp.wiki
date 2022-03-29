@@ -1,4 +1,4 @@
-## 1. Unique Pointers. 
+## 1. Unique Pointers 
    * needs to include <memory> 
    * the underlying pointer does not have to be shared with other parts of the code
    * overloads `*` and `->`
