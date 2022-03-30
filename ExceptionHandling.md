@@ -43,4 +43,17 @@
 ### Constructors and Destructors
   * if the constructor throws an exception, then the destructor does not execute
   * use smart pointers instead of raw pointers which need to be deleted manually
-  * avoid throwing exception at the destructor
+  * avoid throwing exceptions at the destructor
+
+### `noexcept`
+  * applied to functions(both in declaration and definition)
+  * indicates the function *does not throw exceptions*
+  * compiler can optimise the function code
+    * no need to generate stack unwinding code
+  * an exception from such function terminates the program
+    * stack may or may not be unwinded
+  * not all functions should use `noexcept` specifier
+    * especially functions calling other functions (in library)
+    * such functions will be exception-neutral
+  * C++11 : the destructors of all the classes are implicitly `noexcept`
+  * use `noexcept` for user-defined classes that have move operations(move CTOR and move assignment) 
