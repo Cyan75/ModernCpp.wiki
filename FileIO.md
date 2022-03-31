@@ -15,3 +15,38 @@
   * all classes can be used for both text and binary I/O
   * additionally they support modes that decide how the file is opened and operated
   * `is_open()` : returns a boolean indicating if a stream is open
+  * opened stream should be closed : `close()`
+    * it will be closed anyway at the end of thescope when the ofstream obj is destroyed
+
+  ```C++
+  std::ofstream out;
+  out.open("data.txt");
+  ...
+  std::ifstream in;
+  in.open("data.txt");
+  ```
+
+#### File Open Modes
+  * the modes can be used while opening a file
+  * the modes are constants defined in `std::ios_base`
+  * some modes can be combined e.g. `std::ios::in | std::ios::out` ...
+  
+  | Mode | Meaning |
+  |--|--|
+  | *app* | seek to the end before each write operation |
+  | *binary* | open in binary mode |
+  | *in* | open for reading(default for `ifstream`) |
+  | *out* | open for writing(default for `ofstream`) |
+  | *trunc* | (truncate) discard file contents before opening |
+  | *ate* | seek to the end after open |
+
+#### Error Handling for File I/O
+  * stream state flags 
+ 
+  | Flag | Meaning | Finction |
+  |--|--|--|
+  | *goodbit* | no error | `bool good()` |
+  | *badbit* | irrecoverable stream error | `bool bad()` |
+  | *failbit* | I/O operation failed | `bool fail()[operator!]` |
+  | *eofbit* | end of file reached during input | `bool of()` |
+
