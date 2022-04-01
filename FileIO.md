@@ -50,3 +50,14 @@
   | *failbit* | I/O operation failed | `bool fail()[operator!]` |
   | *eofbit* | end of file reached during input | `bool of()` |
 
+#### Character I/O and Seeking
+  * input and output streams internally have a pointer representing the position the operation will be performed
+   * can designate the starting location of file reading
+   * put pointer : for output stream  
+     * `tellp()` : the current position of the put pointer
+     * `seekp(offset, base position)` :
+   * get pointer : for input stream  
+     * `tellg()` : the current position of the get pointer
+     * `seekg(offset, base position)` : read the stream
+  * base position : `std::ios::beg`, `std::ios::cur`, `std::ios::end`
+  * if the file does not exist, `fstream` will not be created
