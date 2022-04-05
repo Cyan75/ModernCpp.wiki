@@ -61,3 +61,9 @@
      * `seekg(offset, base position)` : read the stream
   * base position : `std::ios::beg`, `std::ios::cur`, `std::ios::end`
   * if the file does not exist, `fstream` will not be created
+
+
+#### binary file format
+  * input → ASCII → binary(hexadecimal form) 
+   `12345678` → `31 32 33 34 35 36 37 38` → `00000000 4E 61 BC 00`(little endian) or `00000000 00 BC 61 AE`
+    * little endian : most significant byte is stored in the smallest memory address
