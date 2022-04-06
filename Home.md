@@ -10,3 +10,4 @@ Welcome to the ModernCpp wiki!
 * [OOP](https://github.com/Cyan75/ModernCpp/wiki/OOP)
 * [Exception Handing](https://github.com/Cyan75/ModernCpp/wiki/ExceptionHandling)
 * [FileIO](https://github.com/Cyan75/ModernCpp/wiki/FileIO)
+* [Templates](https://github.com/Cyan75/ModernCpp/wiki/Templates)
