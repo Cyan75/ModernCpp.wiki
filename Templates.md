@@ -22,7 +22,7 @@
   * after deduction, the template is instantiated   
   `Max<int>(3.5);` 
 
-#### Template Instantiation
+### Template Instantiation
   * a template function or class only act as a blueprint
   * the compiler generates code from the blueprint at compile time
   * template instantiation implicitly occurs when ...
@@ -32,3 +32,11 @@
     * creating explicit specialisation
   * full definition of template should be available
   * define in header file
+
+### Explicit Specialisation
+  * template specialised for a particular type
+  * provides correct semantics for some datatype
+  * or implement an algorithm optimally for a specific type
+  * explicitly specialised functions must be defined in a .cpp file
+  * primary template definition should occur before specialisation
+
