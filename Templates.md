@@ -32,11 +32,17 @@
     * creating explicit specialisation
   * full definition of template should be available
   * define in header file
-
+---
 ### Explicit Specialisation
   * template specialised for a particular type
   * provides correct semantics for some datatype
   * or implement an algorithm optimally for a specific type
   * explicitly specialised functions must be defined in a .cpp file
   * primary template definition should occur before specialisation
-
+---
+### Non-type Template Arguments
+  * expression that is computed at compile time within a template argument list
+  * must be a constant expression 
+  > - constant expressions : address, reference, integrals, nullptr, enums
+  * part of the template type
+  * used by `std::begin` and  `std::end` 
