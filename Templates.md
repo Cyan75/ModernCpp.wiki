@@ -12,7 +12,7 @@
   * template type argument is called type name
   * can accept any type
   * the template type can be used as return type
-
+---
 ### Template Argument Deduction
   * process of deducing the type
   * each function argument is examined
@@ -21,3 +21,14 @@
   * type conversion are not performed 
   * after deduction, the template is instantiated   
   `Max<int>(3.5);` 
+
+#### Template Instantiation
+  * a template function or class only act as a blueprint
+  * the compiler generates code from the blueprint at compile time
+  * template instantiation implicitly occurs when ...
+    * a function template is invoked
+    * taking address of a function template
+    * using explicit instantiation
+    * creating explicit specialisation
+  * full definition of template should be available
+  * define in header file
