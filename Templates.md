@@ -12,3 +12,12 @@
   * template type argument is called type name
   * can accept any type
   * the template type can be used as return type
+
+### Template Argument Deduction
+  * process of deducing the type
+  * each function argument is examined
+  * the corresponding type argument is deduced from the argument
+  * the type argument deduction should lead to same type
+  * type conversion are not performed 
+  * after deduction, the template is instantiated   
+  `Max<int>(3.5);` 
