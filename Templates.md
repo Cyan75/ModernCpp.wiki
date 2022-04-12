@@ -46,3 +46,33 @@
   > - constant expressions : address, reference, integrals, nullptr, enums
   * part of the template type
   * used by `std::begin` and  `std::end` 
+
+#### Perfect Forwarding
+  * an R-value initialised with an L-value invokes copy CTOR
+    * copy CTOR Is invoked for L-values
+    * use `std::move` to handle this
+  ```C++
+  class Employee{
+    std::string m_Name;
+    Integer m_Id;
+  public:
+     Employee(const std::string &name, const Integer &id) : m_Name{name}, m_Id{id} {
+         std::cout<<"Employee(const std::string &name, const Integer &id)" << std::endl;
+     }
+     Employee(std::string &&name, Integer &&id): m_Name{name}, m_Id{std::move(id)} {
+        std::cout<<"Employee(std::string &&name, Integer &&id)"<<std::endl;
+     }
+  };
+
+  int main(){
+     Employee emp{"Jake", 100};
+     return 0;
+  }
+  ```
+  * CTOR taking templated argument handles this
+  ```C++
+  template<typename T1, typename T2>
+  Employee(T1 &&name, T2 &&id): m_Name{name}, m_Id{id}{
+     std::cout <<"Employee(T1 &&name, T2 &&id)"<<std::endl;
+  }
+  ```
