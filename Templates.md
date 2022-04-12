@@ -76,3 +76,12 @@
      std::cout <<"Employee(T1 &&name, T2 &&id)"<<std::endl;
   }
   ```
+  * when L-values are passed as arguments, they remain L-value references
+  * when R-values are passed as arguments, they become R-value references
+    * this will happen only when the function template accepts R-value references as its argument
+    * in case the argument of the function template are of L-value references, the reference collapsing will not apply
+  * Perfect forwarding using `std::forward`
+    * the information about the type whether it is L-value reference, or R-value reference should be preserved
+    *`std::forward` ensures that the argument type is preserved
+
+    
