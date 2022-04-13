@@ -39,7 +39,7 @@
   * or implement an algorithm optimally for a specific type
   * explicitly specialised functions must be defined in a .cpp file
   * primary template definition should occur before specialisation
----
+
 ### Non-type Template Arguments
   * expression that is computed at compile time within a template argument list
   * must be a constant expression 
@@ -85,10 +85,29 @@
   * Perfect forwarding using `std::forward`
     * the information about the type whether it is L-value reference, or R-value reference should be preserved
     *`std::forward` ensures that the argument type is preserved
-    
+
+---    
 ### Variadic Templates (C++11)
   * template parameter pack : `template<typename...Params>`
     * Params : an alias to the list of template typenames
   * function parameter pack : `void Print(Params... arg);`
     * this function can accept any number and any type of arguments
   * use recursion and a base case function
+  ```C++
+  template<typename T, typename...Params>
+  //Function parameter pack
+  void Print(T a, Params... args) {
+     Print(args...);
+  }
+
+  // base case function
+  void Print(){
+    std::cout << std::endl;
+  }
+
+  int main() {
+    Print(1, 2.5, 3, "4");
+    return 0;
+  }
+  ```
+  * `sizeof()` : the number of parameters in the template parameter pack and the function parameter pack 
