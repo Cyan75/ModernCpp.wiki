@@ -47,7 +47,9 @@
   * part of the template type
   * used by `std::begin` and  `std::end` 
 
-#### Perfect Forwarding
+---
+
+### Perfect Forwarding (C++11)
   * an R-value initialised with an L-value invokes copy CTOR
     * copy CTOR Is invoked for L-values
     * use `std::move` to handle this
@@ -83,5 +85,10 @@
   * Perfect forwarding using `std::forward`
     * the information about the type whether it is L-value reference, or R-value reference should be preserved
     *`std::forward` ensures that the argument type is preserved
-
     
+### Variadic Templates (C++11)
+  * template parameter pack : `template<typename...Params>`
+    * Params : an alias to the list of template typenames
+  * function parameter pack : `void Print(Params... arg);`
+    * this function can accept any number and any type of arguments
+  * use recursion and a base case function
