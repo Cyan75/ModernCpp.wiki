@@ -111,3 +111,18 @@
   }
   ```
   * `sizeof()` : the number of parameters in the template parameter pack and the function parameter pack 
+
+### Class Templates
+ > - for classes that can handle different types
+ > - STL already has implementation of class templates with containers
+  ```C++
+  template<typename T, int size>
+  class Stack{
+    ...
+  };
+  
+  int main(){
+    Stack<int, 10> s;
+    return 0;
+  }
+  ```
