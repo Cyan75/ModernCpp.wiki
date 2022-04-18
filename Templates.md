@@ -126,3 +126,10 @@
     return 0;
   }
   ```
+
+### Class Template Explicit Specialisation
+  * definition of special behaviour for a specific type by providing  an explicit specialisation of the function template for that type
+  * explicit specialisation of a member function template 
+     * the function definition should be in the namespace scope
+     * the definition inside the class is impossible
+  * 
