@@ -127,9 +127,26 @@
   }
   ```
 
-### Class Template Explicit Specialisation
+#### Class Template Explicit Specialisation
   * definition of special behaviour for a specific type by providing  an explicit specialisation of the function template for that type
   * explicit specialisation of a member function template 
      * the function definition should be in the namespace scope
      * the definition inside the class is impossible
-  * 
+
+#### Class Template Partial Specialisation
+  * specialising some of template parameters in a class
+
+### Type Definition `typedef` 
+  * introduces a name for an existing type : a new name for existing type
+  * this name becomes a synonym of that type
+  * useful to construct shorter or more meaningful names for existing types
+  * simplifies declaration of some types  
+     function pointers and templates
+  * implementation details that may change can be encapsulated
+
+### Type Alias
+  * creates a name that is a synonym of existing type
+  * does not introduce a new type
+  * same as a `typedef` declaration
+  * created through `using`
+   `using` ***`identifier`*** = ***`type;`***
