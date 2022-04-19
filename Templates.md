@@ -149,4 +149,4 @@
   * does not introduce a new type
   * same as a `typedef` declaration
   * created through `using`  
-   `using` ***`identifier`*** = ***`type;`***
+   `using` ***`identifier = type;`***
