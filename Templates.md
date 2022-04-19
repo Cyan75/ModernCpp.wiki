@@ -148,5 +148,5 @@
   * creates a name that is a synonym of existing type
   * does not introduce a new type
   * same as a `typedef` declaration
-  * created through `using`
+  * created through `using`  
    `using` ***`identifier`*** = ***`type;`***
