@@ -150,3 +150,20 @@
   * same as a `typedef` declaration
   * created through `using`  
    `using` ***`identifier = type;`***
+
+### Type Traits
+  * Type traits give the ability to introspect
+    * find the characteristics of types at compile time
+    * transform the properties of the type
+  * useful in template metaprogramming
+  * will either return a boolean or a type when inspecting types
+  * provides template-based interface and defined in header
+   `<type_traits>`
+  * some traits require support from the compiler
+    * compiler provides intrinsic for such traits
+
+### Static Assertion
+  * `static_assert` is a new kind of declaration for evaluating expressions
+  * Accepts an expression and a user defined message
+  * used for testing an expression at compile time
+  * if the expression returns false, the compiler displays the specified message and compilation fails
