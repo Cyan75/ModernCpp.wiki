@@ -19,3 +19,25 @@
 
 
 ## 2. Lambda Expressions
+  * defines an anonymous function object
+  * syntactic shortcut for a function object : can create a function without creating a class or structure or having to overload the function call operator
+  * can be passed as an argument
+  * can accept parameters and return values
+  * typically, encapsulates a few lines of code
+  * behaves like a normal function when invoked
+  * replaces function objects
+  * internally, implemented as a nameless function object
+  * use auto to provide an explicit name
+  * Syntax
+  ```C++
+  auto fn = [](<args>)<mutable><excp specification> -> <return type> 
+  {
+     lambda body ...
+  }
+  // fn is a function object instance
+  ```
+  * internally implemented as a function object
+    * a compiler creates a class and overloads the function call operator in it
+    * the function call operator will contain the implementation body of the lambda expression
+    * use auto : the name of the class that the compiler internally uses is not known
+ 
