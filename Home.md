@@ -11,4 +11,4 @@ Welcome to the ModernCpp wiki!
 * [Exception Handing](https://github.com/Cyan75/ModernCpp/wiki/ExceptionHandling)
 * [FileIO](https://github.com/Cyan75/ModernCpp/wiki/FileIO)
 * [Templates](https://github.com/Cyan75/ModernCpp/wiki/Templates)
-* [Lambda](https://github.com/Cyan75/ModernCpp/wiki/Lambda)
+* [𝝠](https://github.com/Cyan75/ModernCpp/wiki/Lambda)
