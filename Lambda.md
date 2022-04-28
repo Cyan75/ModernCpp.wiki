@@ -8,13 +8,14 @@
   * more efficient that function pointer
   * usually implemented as structs
 
-|  |  |
+| **Function Pointer** | **Function Object** |
 |--|--|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| invoked through a pointer | invoked through an object |
+| dynamic in nature | static in nature |
+| can be specified at runtime | must be specified at compile time |
+| difficult to optimise | easy to optimise |
+| slow | fast |
+| cannot store state | can store state |
+
+
+## 2. Lambda Expressions
