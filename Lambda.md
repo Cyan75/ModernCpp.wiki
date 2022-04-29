@@ -40,4 +40,8 @@
     * a compiler creates a class and overloads the function call operator in it
     * the function call operator will contain the implementation body of the lambda expression
     * use auto : the name of the class that the compiler internally uses is not known
+
+## 3. Lambda Internals
+  * `auto` lambda argument : the lambda expression will work with any type
+  * 
  
